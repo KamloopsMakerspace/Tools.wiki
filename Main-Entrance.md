@@ -1,0 +1,1 @@
+The Wall of Shame is a cork board where we hang things that fail spectacularly.  Often with humorous notes about what went horribly wrong.
