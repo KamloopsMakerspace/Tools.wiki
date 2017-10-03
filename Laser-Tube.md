@@ -1,3 +1,0 @@
-The original tube in this machine came from RECI by way of G.Weike.  We estimate that it lived just north of 1000 hours. The [Hour Meter](./bflc/hour_meter) was not installed for the first part of its life, so we had to extrapolate from the number of hours/day spent burning while we had the meter installed...
-
-Anyway the RECI S7 tube eventually died, and the good folks at [http://laserpsu.com/] sold us an equivalent unit for about a quarter of what G.Weike wanted for a replacement part.  The new laser tube is a Model 1450 and it is expected to run for about 10,000 hours if we can keep the operating current at or below 16mA.  This will be enforced by adding a [Current limiter](./bflc/interlocks/current_limit) to the [High Voltage Power Supply](./bflc/hv_power_supply)
