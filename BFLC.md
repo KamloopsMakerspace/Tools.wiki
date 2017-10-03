@@ -1,7 +1,8 @@
 The BFLC has some important components inside:
-   * [Laser Tube](./bflc/laser_tube)
-   * [High Voltage Power Supply](./hv_power_supply)
-   * [Motor Power Supply](./motor_power_supply)
- 
+   * [Laser Tube](./metal_room:bflc:parts:laser_tube)
+   * [Power Supplies](./metal_room:bflc:power_supplies)
+   * [Interlocks](./metal_room:bflc:parts:interlocks)
+   * [Controllers](./metal_room:bflc:parts:controllers)
+
 
    
