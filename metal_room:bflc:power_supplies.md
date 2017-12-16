@@ -1,0 +1,1 @@
+Big Fucking Laser Cutter has four power supplies.  High Voltage, Motor, General, and lighting.
